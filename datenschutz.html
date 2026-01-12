@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung - Glance</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --page-bg: #f5f5f7;
+            --text: #1d1d1f;
+            --text-secondary: #424245;
+            --header-gradient: linear-gradient(135deg, #5856D6 0%, #7B79E0 100%);
+            --section-bg: #ffffff;
+            --section-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            --accent: #5856D6;
+            --border: #e5e5e7;
+            --link-bg: #5856D6;
+            --link-bg-hover: #7B79E0;
+            --link-text: #ffffff;
+            --footer: #86868b;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --page-bg: #000000;
+                --text: #f5f5f7;
+                --text-secondary: #a1a1a6;
+                --section-bg: #1c1c1e;
+                --section-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+                --border: #38383a;
+                --link-bg: #7B79E0;
+                --link-bg-hover: #5856D6;
+                --footer: #86868b;
+            }
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--page-bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 17px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .header {
+            background: var(--header-gradient);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .header p {
+            opacity: 0.85;
+            font-size: 15px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        .section {
+            background: var(--section-bg);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: var(--section-shadow);
+        }
+        h2 {
+            color: var(--text);
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        p {
+            margin-bottom: 14px;
+            color: var(--text-secondary);
+        }
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+        li {
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+        }
+        strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+        a {
+            color: var(--accent);
+        }
+        @media (prefers-color-scheme: dark) {
+            a {
+                color: #A5A4E8;
+            }
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 14px 28px;
+            background: var(--link-bg);
+            color: var(--link-text);
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 15px;
+            transition: background 0.2s ease;
+        }
+        .back-link:hover {
+            background: var(--link-bg-hover);
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--footer);
+            font-size: 14px;
+        }
+        .footer a {
+            color: var(--footer);
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .highlight-box {
+            background: rgba(88, 86, 214, 0.08);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin: 16px 0;
+        }
+        @media (prefers-color-scheme: dark) {
+            .highlight-box {
+                background: rgba(88, 86, 214, 0.2);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Datenschutzerklärung</h1>
+        <p>Glance · Stand: Januar 2025</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Verantwortlicher</h2>
+            <p>Verantwortlich für die Datenverarbeitung in dieser App ist:</p>
+            <div class="highlight-box">
+                <strong>CodeCraft</strong><br>
+                Matthias Steins<br>
+                Stationsweg 69<br>
+                41068 Mönchengladbach<br>
+                E-Mail: <a href="mailto:support@codecraftcom.de">support@codecraftcom.de</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>2. Was ist Glance?</h2>
+            <p>Glance ist dein persönlicher Snippet-Speicher für wichtige Informationen. Die App ermöglicht es dir, häufig benötigte Daten wie IBAN, Ausweisnummern, Adressen, Telefonnummern und E-Mail-Adressen sicher zu speichern und schnell per Tastatur-Extension einzufügen.</p>
+        </div>
+
+        <div class="section">
+            <h2>3. Welche Daten werden verarbeitet?</h2>
+            <p>Glance speichert alle Daten <strong>lokal auf deinem Gerät</strong>:</p>
+            <ul>
+                <li><strong>Snippets:</strong> IBAN, Ausweisnummern, Adressen, Telefonnummern, E-Mails und andere Text-Snippets</li>
+                <li><strong>Einstellungen:</strong> Deine App-Präferenzen und Sortieroptionen</li>
+                <li><strong>Biometrische Sperre:</strong> Face ID/Touch ID wird nur zur Authentifizierung genutzt, biometrische Daten verlassen nie dein Gerät</li>
+            </ul>
+            <p><strong>Optional - iCloud Sync:</strong> Wenn aktiviert, werden deine Snippets in deinem persönlichen iCloud-Account synchronisiert. Wir haben keinen Zugriff auf deine iCloud-Daten.</p>
+        </div>
+
+        <div class="section">
+            <h2>4. Tastatur-Extension</h2>
+            <p>Glance bietet eine Tastatur-Extension zum schnellen Einfügen von Snippets:</p>
+            <ul>
+                <li>Die Tastatur hat <strong>keinen Internetzugang</strong> (Full Access ist deaktiviert)</li>
+                <li>Es werden keine Tastatureingaben protokolliert oder übertragen</li>
+                <li>Die Tastatur greift nur auf deine lokal gespeicherten Snippets zu</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>5. Texterkennung (OCR)</h2>
+            <p>Glance kann Text per Kamera scannen und als Snippet speichern:</p>
+            <ul>
+                <li>Die Texterkennung erfolgt <strong>vollständig auf deinem Gerät</strong></li>
+                <li>Keine Übertragung von Bildern an externe Server</li>
+                <li>Gescannte Daten werden nur lokal gespeichert</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. Widgets</h2>
+            <p>Glance bietet Widgets für den schnellen Zugriff auf Snippets:</p>
+            <ul>
+                <li>Widgets zeigen nur von dir ausgewählte Snippets an</li>
+                <li>Alle Daten werden lokal verarbeitet</li>
+                <li>Keine Übertragung an externe Dienste</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>7. Biometrische Sicherheit</h2>
+            <p>Glance unterstützt Face ID und Touch ID zum Schutz deiner Daten:</p>
+            <ul>
+                <li>Biometrische Daten werden nur von iOS verarbeitet</li>
+                <li>Wir haben keinen Zugriff auf deine biometrischen Daten</li>
+                <li>Die Authentifizierung erfolgt vollständig auf deinem Gerät</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>8. Datenweitergabe</h2>
+            <p>Wir geben <strong>keine</strong> Daten an Dritte weiter. Es gibt:</p>
+            <ul>
+                <li>Keine Werbung</li>
+                <li>Keine Tracking-Dienste</li>
+                <li>Keine Analyse-Tools</li>
+                <li>Keine Weitergabe an Partner oder Drittanbieter</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>9. Deine Rechte</h2>
+            <p>Du hast jederzeit folgende Rechte:</p>
+            <ul>
+                <li><strong>Auskunft:</strong> Alle Daten sind auf deinem Gerät einsehbar</li>
+                <li><strong>Löschung:</strong> Lösche die App und alle lokalen Daten werden entfernt</li>
+                <li><strong>Export:</strong> Kopiere deine Snippets jederzeit</li>
+                <li><strong>iCloud-Daten:</strong> Können separat in den iCloud-Einstellungen gelöscht werden</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>10. Kontakt</h2>
+            <p>Bei Fragen zum Datenschutz erreichst du uns unter:</p>
+            <p><a href="mailto:support@codecraftcom.de?subject=Glance%20App%20-%20Datenschutz">support@codecraftcom.de</a></p>
+        </div>
+
+        <a href="index.html" class="back-link">← Zurück zur Übersicht</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 CodeCraft · <a href="impressum.html">Impressum</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
+    </div>
+</body>
+</html>
